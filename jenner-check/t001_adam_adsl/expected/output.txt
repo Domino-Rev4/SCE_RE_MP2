@@ -1,0 +1,16 @@
+
+    usubjid                actarm  sex  age
+-----------  --------------------  ---  ---
+01-701-1015  Placebo               F     63
+01-701-1023  Xanomeline Low Dose   M     64
+01-701-1028  Xanomeline High Dose  F     71
+01-701-1034  Placebo               M     68
+01-701-1047  Xanomeline Low Dose   F     55
+01-701-1097  Xanomeline High Dose  M     74
+01-703-1086  Placebo               F     57
+01-703-1096  Xanomeline Low Dose   M     76
+01-703-1182  Xanomeline High Dose  F     69
+01-703-1218  Placebo               M     81
+01-703-1239  Xanomeline Low Dose   F     59
+01-704-1266  Xanomeline High Dose  M     66
+

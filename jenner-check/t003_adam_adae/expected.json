@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T07:45:12Z",
+  "_captured_run_id": "r_7071337c669b4140b75f071a80b589f6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote adam.adsl (3 rows, 2 columns).",
+    "NOTE: Wrote sdtm.ae (4 rows, 5 columns).",
+    "NOTE: Wrote sdtm.ex (4 rows, 3 columns).",
+    "NOTE: Wrote adae (4 rows, 7 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T07:45:12Z",
+  "_captured_run_id": "r_120ed07be44d4bd6a5f7b07e31fe168a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote adam.advs (12 rows, 6 columns).",
+    "NOTE: Wrote metadata.t_vscat (1 rows, 6 columns).",
+    "NOTE: Wrote advs (12 rows, 9 columns).",
+    "NOTE: Wrote post_base (12 rows, 7 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

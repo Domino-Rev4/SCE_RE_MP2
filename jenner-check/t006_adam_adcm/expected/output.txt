@@ -1,0 +1,7 @@
+
+    usubjid                actarm        cmtrt
+-----------  --------------------  -----------
+01-701-1015  Placebo               Paracetamol
+01-701-1023  Xanomeline Low Dose   Lisinopril
+01-701-1028  Xanomeline High Dose  Metformin
+

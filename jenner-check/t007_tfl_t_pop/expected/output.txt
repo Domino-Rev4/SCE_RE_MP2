@@ -1,0 +1,34 @@
+                                         Domino Page ^{thispage} of ^{lastpage}
+                                                      Table 14.1.1
+                                                 Summary of Populations
+                                                All Randomized Subjects
+
+                                                               Placebo                           Xanomeline Low Dose               Xanomeline High Dose
+Age Group                                           Statistic   (N=4)                             (N=4)                             (N=4)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                                                                                                                                                   
+Less than 60 years old                              n (%)      1 (25.0)                          2 (50.0)                          0                               
+60 years old <= age < 65 years old                  n (%)      1 (25.0)                          1 (25.0)                          0                               
+65 years old <= age < 70 years old                  n (%)      1 (25.0)                          0                                 2 (50.0)                        
+70 years old <= age < 75 years old                  n (%)      0                                 0                                 2 (50.0)                        
+75 years old <= age < 80 years old                  n (%)      0                                 1 (25.0)                          0                               
+80 years and older                                  n (%)      1 (25.0)                          0                                 0
+
+                                                      Source: ADSL
+                              Percentages are based on the number of subjects in each trea
+                                         Domino Page ^{thispage} of ^{lastpage}
+                                                      Table 14.1.1
+                                                 Summary of Populations
+                                                All Randomized Subjects
+
+
+ORDER1                          *AGE_GROUP  *STATISTIC  PLACEBO*_(N=4)  XANOMELINE_LOW_DOSE*_(N=4)  XANOMELINE_HIGH_DOSE*_(N=4)  _BREAK_
+------  ----------------------------------  ----------  --------------  --------------------------  ---------------------------  -------
+     1                                                                                                                                 .
+     2  Less than 60 years old              n (%)       1 (25.0)        2 (50.0)                    0                                  .
+     3  60 years old <= age < 65 years old  n (%)       1 (25.0)        1 (25.0)                    0                                  .
+     4  65 years old <= age < 70 years old  n (%)       1 (25.0)        0                           2 (50.0)                           .
+     5  70 years old <= age < 75 years old  n (%)       0               0                           2 (50.0)                           .
+     6  75 years old <= age < 80 years old  n (%)       0               1 (25.0)                    0                                  .
+     7  80 years and older                  n (%)       1 (25.0)        0                           0                                  .
+

@@ -1,0 +1,10 @@
+
+    usubjid                actarm  lbtestcd                lbtest  lbstresn
+-----------  --------------------  --------  --------------------  --------
+01-701-1015  Placebo               ALT       Alanine Aminotransfe         .
+01-701-1015  Placebo               AST       Aspartate Aminotrans         .
+01-701-1023  Xanomeline Low Dose   ALT       Alanine Aminotransfe         .
+01-701-1023  Xanomeline Low Dose   AST       Aspartate Aminotrans         .
+01-701-1028  Xanomeline High Dose  ALT       Alanine Aminotransfe         .
+01-701-1028  Xanomeline High Dose  AST       Aspartate Aminotrans         .
+
