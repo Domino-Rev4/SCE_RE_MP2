@@ -1,0 +1,8 @@
+
+    usubjid                actarm    aedecod                       aesoc     aerel  aestdy  visitnum  exdose
+-----------  --------------------  ---------  --------------------------  --------  ------  --------  ------
+01-701-1015  Placebo               Headache   Nervous system disorders    PROBABLE       5         3      54
+01-701-1015  Placebo               Nausea     Gastrointestinal disorders  POSSIBLE      20         4      54
+01-701-1023  Xanomeline Low Dose   Dizziness  Nervous system disorders    DEFINITE       8         3      81
+01-701-1028  Xanomeline High Dose  Diarrhoea  Gastrointestinal disorders  NONE          40         4      81
+

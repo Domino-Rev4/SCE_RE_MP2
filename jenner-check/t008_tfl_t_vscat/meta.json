@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_tfl_t_vscat",
+  "source_file": "prod/tfl/t_vscat.sas",
+  "source_blob_sha": "6f2d5baf3a27b6ba089f25e0543ebc9ba065b63c",
+  "source_commit": "726d420a4226779ec4087de661121288cf5b89cd",
+  "notes": "t_vscat.sas builds the Categorical Vital Signs Summary table (high/low criteria on SYSBP/DIABP/PULSE); mock ADVS (12 rows spanning below-low/in-range/above-high) + METADATA.t_vscat supplied inline; tfl_metadata macro reused unmodified."
+}

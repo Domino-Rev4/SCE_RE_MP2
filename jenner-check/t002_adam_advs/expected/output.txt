@@ -1,0 +1,16 @@
+
+    usubjid                actarm  sex  age  vstestcd                    vstest  visitnum  vsstresn
+-----------  --------------------  ---  ---  --------  ------------------------  --------  --------
+01-701-1015  Placebo               F     63  SYSBP     Systolic Blood Pressure          3       128
+01-701-1015  Placebo               F     63  DIABP     Diastolic Blood Pressure         3        82
+01-701-1015  Placebo               F     63  PULSE     Pulse Rate                       3        72
+01-701-1023  Xanomeline Low Dose   M     64  SYSBP     Systolic Blood Pressure          3       145
+01-701-1023  Xanomeline Low Dose   M     64  DIABP     Diastolic Blood Pressure         3        95
+01-701-1023  Xanomeline Low Dose   M     64  PULSE     Pulse Rate                       3        88
+01-701-1028  Xanomeline High Dose  F     71  SYSBP     Systolic Blood Pressure          3       118
+01-701-1028  Xanomeline High Dose  F     71  DIABP     Diastolic Blood Pressure         3        76
+01-701-1028  Xanomeline High Dose  F     71  PULSE     Pulse Rate                       3        64
+01-701-1034  Placebo               M     68  SYSBP     Systolic Blood Pressure          3       132
+01-701-1034  Placebo               M     68  DIABP     Diastolic Blood Pressure         3        84
+01-701-1034  Placebo               M     68  PULSE     Pulse Rate                       3        70
+

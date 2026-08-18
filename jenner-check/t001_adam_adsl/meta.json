@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_adam_adsl",
+  "source_file": "prod/adam/ADSL.sas",
+  "source_blob_sha": "6d1cac4dec4cbd1b7c93bd060be82b0f1eee6914",
+  "source_commit": "726d420a4226779ec4087de661121288cf5b89cd",
+  "notes": "ADSL.sas is a straight `set sdtm.dm` derivation; mock SDTM.DM (12 subjects, CDISC Pilot naming) supplied inline, logic unmodified."
+}

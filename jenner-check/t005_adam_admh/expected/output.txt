@@ -1,0 +1,7 @@
+
+    usubjid                actarm           mhterm                   mhbodsys
+-----------  --------------------  ---------------  -------------------------
+01-701-1015  Placebo               Hypertension     Cardiac disorders
+01-701-1023  Xanomeline Low Dose   Type 2 diabetes  Endocrine disorders
+01-701-1028  Xanomeline High Dose  Osteoarthritis   Musculoskeletal disorders
+

@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ADAM assigned path=/tmp/work/r_776c0330a3734a45aa9f0cc6ef8b80ee/work/c4e1e860-739e-4d70-a685-f04cbee41752.
+NOTE: Library SDTM assigned path=/tmp/work/r_776c0330a3734a45aa9f0cc6ef8b80ee/work/c4e1e860-739e-4d70-a685-f04cbee41752.
+NOTE: DATA sdtm.dm
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote sdtm.dm (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adam.adsl
+
+
+NOTE: Read 12 rows from sdtm.dm.
+NOTE: Wrote adam.adsl (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=adam.adsl
+
+NOTE: PROC PRINT completed: 12 observations printed, 4 variables

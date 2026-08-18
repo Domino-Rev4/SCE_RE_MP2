@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_adam_advs",
+  "source_file": "prod/adam/ADVS.sas",
+  "source_blob_sha": "52884f891bd876350c27ead9e660a064490d6a69",
+  "source_commit": "726d420a4226779ec4087de661121288cf5b89cd",
+  "notes": "ADVS.sas merges ADSL with SDTM.VS by usubjid; mock ADSL (4 subjects) + SDTM.VS (SYSBP/DIABP/PULSE) supplied inline, merge logic unmodified."
+}

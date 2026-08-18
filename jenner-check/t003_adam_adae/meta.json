@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_adam_adae",
+  "source_file": "prod/adam/ADAE.sas",
+  "source_blob_sha": "7f12fd34e8b4ab4679bc5ac3ef0f35b6df3f2202",
+  "source_commit": "726d420a4226779ec4087de661121288cf5b89cd",
+  "notes": "ADAE.sas merges ADSL/SDTM.AE/SDTM.EX and derives VISITNUM from AESTDY; mock data supplied inline, merge/derivation logic unmodified."
+}

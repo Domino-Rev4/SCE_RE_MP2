@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_adam_adcm",
+  "source_file": "prod/adam/ADCM.sas",
+  "source_blob_sha": "d852a07c2e5f17c83db9c6b76b77b586d6ada5f7",
+  "source_commit": "726d420a4226779ec4087de661121288cf5b89cd",
+  "notes": "ADCM.sas merges ADSL with SDTM.CM by usubjid; mock concomitant medication data supplied inline, merge logic unmodified."
+}
